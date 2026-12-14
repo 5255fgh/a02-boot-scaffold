@@ -32,6 +32,8 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.Set;
 
+import static com.a02.boot.framework.common.constants.CommonConstants.TRACE_ID_HEADER;
+
 /**
  * 操作日志记录处理。
  */
@@ -45,8 +47,6 @@ public class LogAspect {
 
     private final ObjectMapper objectMapper;
     private final ApplicationEventPublisher eventPublisher;
-
-    private static final String TRACE_ID_HEADER = CommonConstants.TRACE_ID_HEADER;
 
     /**
      * 请求参数 / 响应体 / 异常信息写入日志的最大长度，超出部分截断并补省略号
